@@ -4,7 +4,7 @@
 C# / ASP.NET Core & SQL Server developer. I help businesses migrate legacy VB6 applications to modern .NET and build web APIs and responsive front ends.
 
 ### About me 
-I'm a C# / ASP.NET Core and SQL Server developer with 10 years of business experience in the software development field. I'm used to turning business ideas into working systems in fast-changing, high-pressure environments and working with diverse teams and customers. After a career break, I rebuilt my skills in modern .NET and built a tested REST API with ASP.NET Core, Entity Framework Core, and SQL Server. I now help businesses move legacy VB6 applications to modern .NET. I'm persistent, and I finish what I start.
+I'm a C# / ASP.NET Core and SQL Server developer with 10 years of professional software development experience, including VB6/desktop/database applications. After a career break, I rebuilt my skills in modern .NET and built a tested REST API with ASP.NET Core, Entity Framework Core, and SQL Server. I now help businesses move legacy VB6 applications to modern .NET. I'm persistent, and I finish what I start.
 
 ### What I'm working on
 - Building and testing REST APIs with ASP.NET Core, Entity Framework Core, and SQL Server.
