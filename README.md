@@ -10,18 +10,14 @@ I'm a C# / ASP.NET Core and SQL Server developer with 10 years of business exper
 - Building and testing REST APIs with ASP.NET Core, Entity Framework Core, and SQL Server.
 <!-- - Next: a VB6 to C# migration case study.
 - Sharpening my React and Ruby on Rails skills. -->
-</br>
 
 ### What I offer
-
 <!-- - VB6 to modern .NET migration -->
 - REST API development (C#, ASP.NET Core, SQL Server)
 <!-- - Responsive web front ends (React / JavaScript, Rails) -->
 
 ### Working remotely
-
-I have experience pair programming remotely over Zoom with developers
-around the world.
+I have experience pair programming remotely over Zoom with developers around the world.
 
 <h2 align="left">Languages and Tools:🌳</h2>
 <br/>
