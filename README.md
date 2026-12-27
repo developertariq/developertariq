@@ -1,31 +1,34 @@
-<h1 align="center">Md Tariq-ul Islam</h1>
-<h4 align="center">Full-Stack Developer</h4>
+<h2 align="center">Md Tariq-ul Islam</h2>
+<h5 align="center">Software Developer</h5>
 
+C# / ASP.NET Core & SQL Server developer. I help businesses migrate legacy VB6 applications to modern .NET and build web APIs and responsive front ends.
+
+### About me 
+I'm a C# / ASP.NET Core and SQL Server developer with 10 years of business experience in the software development field. I'm used to turning business ideas into working systems in fast-changing, high-pressure environments and working with diverse teams and customers. After a career break, I rebuilt my skills in modern .NET and built a tested REST API with ASP.NET Core, Entity Framework Core, and SQL Server. I now help businesses move legacy VB6 applications to modern .NET. I'm persistent, and I finish what I start.
+
+### What I'm working on
+- Building and testing REST APIs with ASP.NET Core, Entity Framework Core, and SQL Server.
+<!-- - Next: a VB6 to C# migration case study.
+- Sharpening my React and Ruby on Rails skills. -->
 </br>
 
-I'm passionate to face challenges and build solutions for desktop and mobile platform.✨
+### What I offer
 
-</br>
+<!-- - VB6 to modern .NET migration -->
+- REST API development (C#, ASP.NET Core, SQL Server)
+<!-- - Responsive web front ends (React / JavaScript, Rails) -->
 
-## About me ⚓
-Experience in implementing multiple business ideas in demanding, growing, rapidly changing circumstances. Familiar with working with a diverse population in a stressful, fast-paced environment. Adopt never give up attitude. 🚀
+### Working remotely
 
-</br>
-
-Here's a list of things I currently keep myself busy with:👏
-- 🛠 Learning software development at [Microverse](https://www.microverse.org/?gclid=CjwKCAiAheacBhB8EiwAItVO257egk_saZ6PFckqnaXy0WbCa9AxUGdXwRfjNsJLvrjyxINbJWkEkBoCcqcQAvD_BwE).
-- ♨ Learning how to build software using CSS, HTML, JavaScript, Ruby, and so on.
-- 🌍 Learning how to work remotely and collaboratively around the world.
-- 💻 Pair programs using Zoom meeting with software developers from all over the world.
-
-</br>
+I have experience pair programming remotely over Zoom with developers
+around the world.
 
 <h2 align="left">Languages and Tools:🌳</h2>
 <br/>
 <p align="left">
   <a href="#"><img src="./languages/VB.NET_Logo.svg" alt="VB.Net" width="40" height="40"/></a>
-  <a href="#"><img src="./languages/C_Sharp_wordmark.svg" alt="C#.Net" width="40" height="40"/></a>
-  <a href="www.github.com/developertariq/TodoAPI"><img src="./tools/netframework-1.svg" alt=".Net Framework" width="40" height="40"/></a>
+  <a href="#"><img src="./languages/C_Sharp_wordmark.svg" alt="C#.Net" width="40" height="40"/></a>  
+  <a href="https://github.com/developertariq/TodoAPI"><img src="./tools/netframework-1.svg" alt=".Net Framework" width="40" height="40"/></a>
   <a href="#"><img src="./languages/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
   <a href="#"><img src="./tools/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
   <a href="#"><img src="./tools/figma-icon.svg" alt="figma" width="40" height="40"/></a>
