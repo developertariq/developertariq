@@ -36,17 +36,17 @@ I have experience pair programming remotely over Zoom with developers around the
   <a href="#"><img src="./tools/sass-original.svg" alt="sass" width="40" height="40"/></a>
   <a href="#"><img src="./tools/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/></a>
   <a href="#"><img src="./tools/Tailwind_CSS_Logo.svg" alt="Tailwind" width="40" height="40"/></a>
-  <!--a href="#"><img src="./languages/microsoft-sql-server-logo-svgrepo-com.svg" alt="MS SQL" width="40" height="40"/></a-->
+  <a href="#"><img src="./languages/microsoft-sql-server-logo-svgrepo-com.svg" alt="MS SQL" width="40" height="40"/></a>
   <a href="#"><img src="./languages/Devicon-ruby-plain-wordmark.svg" alt="Ruby" width="40" height="40"/></a>
   <a href="#"><img src="./tools/Ruby_On_Rails_Logo.svg" alt="Ruby on rails" width="40" height="40"/></a>
-  <!--a href="#"><img src="./tools/crystal-reports-logo.png" alt="Crystal Reports" width="40" height="40"/></a>
-  <a href="#"><img src="./tools/ActiveReports-Logo.png" alt="Active Reports" width="40" height="40"/></a-->
+  <a href="#"><img src="./tools/crystal-reports-logo.png" alt="Crystal Reports" width="40" height="40"/></a>
+  <a href="#"><img src="./tools/ActiveReports-Logo.png" alt="Active Reports" width="40" height="40"/></a>
 </p>
 
 </br>
 </br>
 
-<h2 align ="left">GitHub Stats</h2>
+<h3 align ="left">GitHub Stats</h3>
 </br>
 <div align="center">
   <img height="180" width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developertariq&show_icons=true&theme=nightowl&layout=compact"/>
